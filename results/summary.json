@@ -1,0 +1,102 @@
+{
+  "project_id": "L-01",
+  "data_origin": "coolprop_reference_eos",
+  "water_1atm": {
+    "fluid": "Water",
+    "P_bar": 1.01325,
+    "T_sat_C": 99.97429584768412,
+    "dH_CoolProp_kJ_kmol": 40650.94047159316,
+    "dH_legacy_kJ_kmol": 25500.0,
+    "error_pct": -37.270823985439215
+  },
+  "ethanol_1atm": {
+    "fluid": "Ethanol",
+    "P_bar": 1.01325,
+    "T_sat_C": 78.42040446751594,
+    "dH_CoolProp_kJ_kmol": 39140.368021556686,
+    "dH_legacy_kJ_kmol": 25500.0,
+    "error_pct": -34.84987165691495
+  },
+  "records": [
+    {
+      "fluid": "Water",
+      "P_bar": 0.5,
+      "T_sat_C": 81.31689313303252,
+      "dH_CoolProp_kJ_kmol": 41519.30764420109,
+      "dH_legacy_kJ_kmol": 25500.0,
+      "error_pct": -38.58279088244496
+    },
+    {
+      "fluid": "Water",
+      "P_bar": 1.01325,
+      "T_sat_C": 99.97429584768412,
+      "dH_CoolProp_kJ_kmol": 40650.94047159316,
+      "dH_legacy_kJ_kmol": 25500.0,
+      "error_pct": -37.270823985439215
+    },
+    {
+      "fluid": "Water",
+      "P_bar": 2.0,
+      "T_sat_C": 120.21009132797184,
+      "dH_CoolProp_kJ_kmol": 39661.090920895906,
+      "dH_legacy_kJ_kmol": 25500.0,
+      "error_pct": -35.70524812123857
+    },
+    {
+      "fluid": "Water",
+      "P_bar": 5.0,
+      "T_sat_C": 151.83107910306705,
+      "dH_CoolProp_kJ_kmol": 37976.61480876946,
+      "dH_legacy_kJ_kmol": 25500.0,
+      "error_pct": -32.85341484909917
+    },
+    {
+      "fluid": "Water",
+      "P_bar": 10.0,
+      "T_sat_C": 179.87800788167635,
+      "dH_CoolProp_kJ_kmol": 36293.44243114347,
+      "dH_legacy_kJ_kmol": 25500.0,
+      "error_pct": -29.739373584142566
+    },
+    {
+      "fluid": "Ethanol",
+      "P_bar": 0.5,
+      "T_sat_C": 61.518409584931135,
+      "dH_CoolProp_kJ_kmol": 40327.488732909645,
+      "dH_legacy_kJ_kmol": 25500.0,
+      "error_pct": -36.767696672392916
+    },
+    {
+      "fluid": "Ethanol",
+      "P_bar": 1.01325,
+      "T_sat_C": 78.42040446751594,
+      "dH_CoolProp_kJ_kmol": 39140.368021556686,
+      "dH_legacy_kJ_kmol": 25500.0,
+      "error_pct": -34.84987165691495
+    },
+    {
+      "fluid": "Ethanol",
+      "P_bar": 2.0,
+      "T_sat_C": 96.70835865545928,
+      "dH_CoolProp_kJ_kmol": 37651.47427057943,
+      "dH_legacy_kJ_kmol": 25500.0,
+      "error_pct": -32.273568315688756
+    },
+    {
+      "fluid": "Ethanol",
+      "P_bar": 5.0,
+      "T_sat_C": 125.26666144386269,
+      "dH_CoolProp_kJ_kmol": 34806.6467713303,
+      "dH_legacy_kJ_kmol": 25500.0,
+      "error_pct": -26.738130887678732
+    },
+    {
+      "fluid": "Ethanol",
+      "P_bar": 10.0,
+      "T_sat_C": 150.69472495198812,
+      "dH_CoolProp_kJ_kmol": 31630.963035654586,
+      "dH_legacy_kJ_kmol": 25500.0,
+      "error_pct": -19.382789669551737
+    }
+  ]
+}

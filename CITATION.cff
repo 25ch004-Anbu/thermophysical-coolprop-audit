@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this Chemical Engineering software, please cite it as below."
+title: "L-01: Reproducible Thermophysical Property & Steam-Table Surrogate Verification Suite (`CoolProp` Baseline)"
+authors:
+  - family-names: "Anbuselvan"
+    alias: "25ch004-Anbu"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: "MIT"
+repository-code: "https://github.com/25ch004-Anbu/thermophysical-coolprop-audit"
